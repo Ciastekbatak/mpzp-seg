@@ -1,0 +1,71 @@
+{
+  "total_tiles": 5000,
+  "unique_plans": 1313,
+  "plan_id_leakage_count": 0,
+  "duplicate_bbox_count": 0,
+  "cross_split_overlap_count": 0,
+  "train_eval_buffer_violation_count": 0,
+  "tiles_with_setback_gt": 2715,
+  "tiles_with_positive_setbacks": 2278,
+  "setback_pixel_counts": {
+    "NIEPRZEKRACZALNA": 24967056,
+    "OBOWIAZUJACA": 8379532
+  },
+  "by_split": {
+    "val": 642,
+    "test": 1090,
+    "train": 3268
+  },
+  "by_city": {
+    "Poznan": 1000,
+    "Krakow": 1000,
+    "Wroclaw": 1000,
+    "Gdansk": 1000,
+    "Gliwice": 600,
+    "Rzeszow": 400
+  },
+  "by_city_split": {
+    "Poznan": {
+      "val": 150,
+      "test": 150,
+      "train": 700
+    },
+    "Krakow": {
+      "val": 150,
+      "test": 150,
+      "train": 700
+    },
+    "Wroclaw": {
+      "val": 150,
+      "test": 150,
+      "train": 700
+    },
+    "Gdansk": {
+      "val": 150,
+      "test": 150,
+      "train": 700
+    },
+    "Gliwice": {
+      "val": 42,
+      "test": 90,
+      "train": 468
+    },
+    "Rzeszow": {
+      "test": 400
+    }
+  },
+  "pixel_counts_by_class": {
+    "BG": 1342577020,
+    "MN": 531328529,
+    "MW": 208439616,
+    "MN_U": 361104611,
+    "U": 487020171,
+    "P_U": 359136750,
+    "KD": 617153433,
+    "ZP_ZL": 916725612,
+    "R": 167353442,
+    "WS": 107211458,
+    "IT": 44931502,
+    "OTHER": 64520721
+  }
+}

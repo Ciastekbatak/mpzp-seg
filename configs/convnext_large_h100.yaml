@@ -1,0 +1,14 @@
+# High-precision `mpzp-seg-pro` (v2) H100 80GB configuration (ConvNeXt-Large UPerNet)
+arch: convnext_large_upernet
+pretrained: true
+data_dir: data/tiles
+stats_path: data/dataset_stats.json
+out_dir: out/convnext_large_h100
+epochs: 25
+batch_size: 12
+img_size: 768
+lr: 0.00015
+weight_decay: 0.02
+num_workers: 6
+compile: true
+seed: 42

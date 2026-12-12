@@ -1,0 +1,21 @@
+# Default open-source `mpzp-seg-base` H100 80GB configuration
+# Recommended progressive schedule (with SDPA fused attention + native 1024px validation):
+#   Stage 1: 15 epochs @ 512x512  (batch_size=28, val_img_size=1024, lr=3e-4, --resume auto --compile)
+#   Stage 2: 15 epochs @ 1024x1024 (batch_size=14, val_img_size=1024, lr=1.2e-4, --init-from <stage1>/best_miou.pt --resume auto --compile)
+arch: segformer_b4
+pretrained: true
+data_dir: data/tiles
+stats_path: data/dataset_stats.json
+out_dir: out/segformer_b4_h100
+epochs: 15
+batch_size: 28
+grad_accum: 1
+img_size: 512
+val_img_size: 1024
+lr: 0.0003
+encoder_lr_mult: 0.25
+weight_decay: 0.01
+num_workers: auto
+compile: true
+grad_checkpointing: false
+seed: 42

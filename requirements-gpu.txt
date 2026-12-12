@@ -1,0 +1,15 @@
+# Pinned H100 GPU Training Dependencies (Google Colab Ultra / RunPod / Lambda)
+# Torch is pre-installed with CUDA on Colab; keep NumPy ABI compatible and omit unused GUI/demo packages.
+numpy>=1.26.4,<2.3
+timm>=1.0.9,<1.1
+segmentation-models-pytorch==0.6.0
+albumentations>=2.0.4,<2.1
+rasterio>=1.4.0,<2
+shapely>=2.1.0,<3
+pyproj>=3.6.1,<4
+opencv-python-headless>=4.10.0,<5
+safetensors>=0.4.5,<1
+pyyaml>=6.0.2,<7
+tqdm>=4.66.5,<5
+scipy>=1.14.0,<2
+scikit-image>=0.24.0,<1

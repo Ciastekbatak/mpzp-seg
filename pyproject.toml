@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mpzp-seg"
+version = "0.2.0"
+description = "Open-source Polish MPZP Tri-Head raster-to-vector zoning & setback segmentation pipeline (mpzp-seg-base + PL-MPZP-Bench v2)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26.4,<2.3",
+    "pillow>=10.0",
+    "shapely>=2.1.0,<3",
+    "pyproj>=3.6.1,<4",
+    "rasterio>=1.4.0,<2",
+    "opencv-python-headless>=4.10.0,<5",
+    "albumentations>=2.0.4,<2.1",
+    "scikit-image>=0.24.0,<1",
+    "httpx>=0.27",
+    "pyyaml>=6.0.2",
+    "tqdm>=4.66.5",
+    "timm>=1.0.9,<1.1",
+    "segmentation-models-pytorch==0.6.0",
+    "safetensors>=0.4.5,<1",
+]
+
+[project.optional-dependencies]
+demo = ["gradio>=4.44.0,<6"]
+dev = ["pytest>=8.0", "nbformat>=5.10"]
+
+[project.scripts]
+mpzp-seg = "mpzp_seg.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

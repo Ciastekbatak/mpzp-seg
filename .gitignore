@@ -1,0 +1,34 @@
+# Python / ML
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Heavy raw data & checkpoints (manifests & metadata stay tracked!)
+data/tiles/
+data/ood_hard_scans/
+data/vector_cache/
+data/harvest_manifest.sqlite*
+dist/dataset_shards/*.tar*
+dist/colab_upload/
+dist/hf_space_stage/
+dist/release/
+out/dry_run/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Keep QA proofs, registries, manifests, checksums
+!out/qa/*.png
+!data/sources_registry.json
+!data/dataset_stats.json
+!dist/dataset_shards/SHA256SUMS.txt
+!dist/dataset_shards/dataset_card.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.100x/
